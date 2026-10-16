@@ -1,22 +1,25 @@
 [![wakatime](https://wakatime.com/badge/user/018e1386-2268-439e-995a-f561048ea85c.svg)](https://wakatime.com/@018e1386-2268-439e-995a-f561048ea85c)
+
 <h1 align="center">👋 ¡Hola! Soy Daniel Sánchez</h1>
-<h3 align="center">Desarrollador Frontend especializado en React desde A Coruña, España</h3>
+<h3 align="center">Desarrollador Frontend especializado en React | Estudiante de Máster en IA y Big Data</h3>
+<h4 align="center">📍 A Coruña, España</h4>
 
 <br>
 
-- 🚀 **Enfocado en**: Desarrollo Frontend moderno, interfaces limpias y componentes reutilizables
-- 🌱 **Actualmente aprendiendo**: React avanzado, TypeScript, optimización de rendimiento web
-- 🎯 **Mejorando constantemente**: Buenas prácticas, accesibilidad, arquitectura Frontend y UX/UI
-- 🛠️ **Tecnologías**: HTML, CSS, JavaScript, React, TypeScript, Tailwind CSS, Git, Node.js, SQL
+- 🚀 **Enfocado en**: Desarrollo Frontend moderno, interfaces limpias y componentes reutilizables.
+- 🎓 **Actualmente estudiando**: Máster en Inteligencia Artificial y Big Data.
+- 🌱 **Ampliando conocimientos en**: React avanzado, TypeScript, Inteligencia Artificial, Big Data y análisis de datos.
+- 🎯 **Mejorando constantemente**: Buenas prácticas, accesibilidad, arquitectura Frontend, UX/UI y optimización del rendimiento web.
+- 🛠️ **Tecnologías**: HTML, CSS, JavaScript, React, TypeScript, Tailwind CSS, Git, Node.js, SQL y Python.
 
 <br>
 
 - 🔗 **Conéctame en LinkedIn**: [Daniel Sánchez](https://www.linkedin.com/in/dani-sanchez-dev/)
-- 📧 **Escríbeme a**: danielsanchezvazquez5@gmail.com
+- 📧 **Escríbeme a**: [danielsanchezvazquez5@gmail.com](mailto:danielsanchezvazquez5@gmail.com)
 
 <h3 align="left">Lenguajes y herramientas:</h3>
 <p align="left">
-   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40" />
   </a>
   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
@@ -34,7 +37,7 @@
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" />
   </a>
-   <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
+  <a href="https://react.dev/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40" />
   </a>
   <a href="https://angular.io" target="_blank" rel="noreferrer">
@@ -58,9 +61,7 @@
   <a href="https://sass-lang.com" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40" />
   </a>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" />
+  </a>
 </p>
-
-
-
-
-
