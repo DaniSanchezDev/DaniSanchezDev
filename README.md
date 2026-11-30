@@ -96,11 +96,11 @@ Trato cada proyecto como si fuera un equipo, aunque lo lleve yo solo:
 ## 📈 Estadísticas en GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&count_private=true&include_all_commits=true&theme=transparent" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=transparent" alt="Lenguajes más usados" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DaniSanchezDev&show_icons=true&count_private=true&include_all_commits=true&theme=transparent" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaniSanchezDev&layout=compact&theme=transparent" alt="Lenguajes más usados" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=transparent" alt="Racha de contribuciones" />
+  <img src="https://streak-stats.demolab.com?user=DaniSanchezDev&theme=transparent" alt="Racha de contribuciones" />
 </p>
 
 <br>
