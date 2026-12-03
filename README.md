@@ -23,7 +23,7 @@ Vengo del desarrollo Frontend con React y ahora estoy llevando ese oficio a la *
 | Proyecto | Descripción |
 |---|---|
 | 🧩 **LangGraph-clasificador** | Clasificador construido con LangGraph como parte del Máster en IA: flujo de agentes con LLMs para categorizar información de forma automática. |
-| 🌬️ **P2 · Parque eólico** (en equipo, código privado) | Plataforma Big Data sobre un clúster Cassandra con Docker y Python para las lecturas de 12 aerogeneradores, con pruebas de tolerancia a fallos y ampliación del clúster. Equipo de 4 con issues, ramas y Pull Requests revisadas. |
+| 🌬️ **P2 · Parque eólico** (código privado) | Tarea en equipo colaborativa entre los 4 miembros: plataforma Big Data sobre un clúster Cassandra con Docker y Python para las lecturas de 12 aerogeneradores, con pruebas de tolerancia a fallos y ampliación del clúster. |
 | 📈 **TrackerIG** | Herramienta para recoger y analizar datos de Instagram y seguir la evolución de métricas en el tiempo. |
 
 > 💡 Echa un vistazo a mis repositorios fijados para ver el código y el estado de cada proyecto.
