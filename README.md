@@ -24,7 +24,6 @@ Vengo del desarrollo Frontend con React y ahora estoy llevando ese oficio a la *
 |---|---|
 | 🧩 **LangGraph-clasificador** | Clasificador construido con LangGraph como parte del Máster en IA: flujo de agentes con LLMs para categorizar información de forma automática. |
 | 📈 **TrackerIG** | Herramienta para recoger y analizar datos de Instagram y seguir la evolución de métricas en el tiempo. |
-| 👕 **Armario-Virtual** | Aplicación para gestionar un armario digital y combinar prendas. |
 
 > 💡 Echa un vistazo a mis repositorios fijados para ver el código y el estado de cada proyecto.
 
